@@ -63,3 +63,6 @@ bash castle.sh
 bash castle.sh
 nano castle.sh
 bash castle.sh
+ls --color=auto
+git init
+git add .
